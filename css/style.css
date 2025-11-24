@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #06293a;
+ 
+}
+body{
+    color: #fff;
+}
+
+
+.inline {
+    
+    margin-right: 20px;
+}
+.main h1{
+    padding-left: 460px;
+}
+
+.rows {
+    display: flex;
+    margin-left: 29px;
+}
+.cols{
+    
+    margin-left: 29px;
+}
+.solve button{
+    background-color: rgb(126, 122, 122);
+    width: 100%;
+    color: #fff;
+    
+}
+.Matrix button{
+    padding-left: 20px;
+    margin-left: 29px;
+    background-color: rgb(126, 122, 122) ;
+    color: #fff;
+}
+.text-output h2{
+    display: inline;
+    margin-left: 20px;
+    margin-top: auto;
+}
+.methods{
+    color: #f9f8f8;
+    
+    
+}
